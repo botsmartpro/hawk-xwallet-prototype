@@ -231,10 +231,24 @@
  #journey-phone-content .ph h3{font-size:19px}
 }
 @media(max-width:800px){.journey-device-stage{overflow-anchor:none}.ph .unit{padding:9px;margin:6px 0}.ph h3{margin:2px 0 8px}.ph .order-note{margin:6px 0}.ph button{margin:6px 0}.ph hr{margin:6px 0}}
+/* xWallet management */
+#journey-phone-content .manage-screen .manage-balance{padding:16px 14px;background:#1b1e25;border-radius:14px;color:#fff;display:flex;flex-direction:column;gap:5px;margin:6px 0 12px}
+.manage-balance small{font-size:10px;letter-spacing:.07em;color:#d4d6db}
+.manage-balance strong{font-size:28px;line-height:1.15;color:#ffc800;font-variant-numeric:tabular-nums}
+.manage-balance span{font-size:11px;color:#e5e5e8}.manage-balance .manage-frozen{color:#ffc800}
+#journey-phone-content .manage-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+#journey-phone-content .manage-grid button{margin:0;min-height:44px;background:white;border:1px solid #e0e1e4;font-weight:600;white-space:normal}
+.manage-mini{display:flex;justify-content:space-between;align-items:center;margin-top:12px;padding:12px;background:#fff;border-radius:12px;border:1px solid #e0e1e4}
+.manage-foot{color:#777;font-size:10px!important;margin-top:12px}
+#journey-phone-content .manage-back{background:transparent;color:#20242a;padding:3px 0;margin:0 0 8px;text-align:left;width:auto;font-size:11px}
+.manage-settings .alt{text-align:left}
+.receipt-sum{display:block;font-size:23px;margin-top:8px}.manage-history-title{font-size:13px;margin:12px 0 6px}
+.manage-history .line{display:flex;justify-content:space-between;gap:6px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #dfe0e3;font-size:10px;overflow-wrap:anywhere}
+.manage-history .line>b{white-space:nowrap}
 </style><body>
 <header><a class="logo" href="#top" aria-label="билайн Pay"><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDQiIGhlaWdodD0iNDQiIHZpZXdCb3g9IjAgMCA0NCA0NCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTIxLjk5NjQgNDMuOTk0OUMzNC4xNDMgNDMuOTk0OSA0My45ODk3IDM0LjE0NjMgNDMuOTg5NyAyMS45OTc1QzQzLjk4OTcgOS44NDg2IDM0LjE0MyAwIDIxLjk5NjQgMEM5Ljg0OTc2IDAgMC4wMDI5ODc2NyA5Ljg0ODYgMC4wMDI5ODc2NyAyMS45OTc1QzAuMDAyOTg3NjcgMzQuMTQ2MyA5Ljg0OTc2IDQzLjk5NDkgMjEuOTk2NCA0My45OTQ5WiIgZmlsbD0iI0ZGQzgwMCIvPgo8cGF0aCBkPSJNMzEuNDYxMyAzOC4zODY3QzIzLjk5MjMgNDIuNjk3NCAxNS44OTE5IDQzLjQ3IDEwLjcxNzggNDAuODg3OEMxNy4zNDIyIDQ0LjgzNTcgMjUuODQ3OCA0NS4xNzcyIDMyLjk5NjkgNDEuMDVDNDAuMTQ2MSAzNi45MTg1IDQ0LjEwNDUgMjkuMzgxMiA0My45OTc5IDIxLjY2ODhDNDMuNjQ4MSAyNy40NDM1IDM4LjkzMDQgMzQuMDc2IDMxLjQ2MTMgMzguMzg2N1oiIGZpbGw9IiMxQjI0MkMiLz4KPHBhdGggZD0iTTI0Ljc4NTcgMS42MTMzMkMyNi4zIDQuMjMzODkgMjIuNjQwMSA5LjE4NDgyIDE2LjYwODUgMTIuNjYzM0MxMC41NzcgMTYuMTQxNyA0LjQ2NDQyIDE2Ljg0MTcgMi45NTAxMyAxNC4yMTY4QzIuODg2MTUgMTQuMDkzMSAyLjgyNjQzIDEzLjk1NjUgMi43ODM3NyAxMy44MTU2QzIuMzkxMzQgMTIuNTk1IDIuODYwNTUgMTEuMDE1OCAzLjk5MDkzIDkuMzUxMjdDNC4xNzQzNSA5LjA5MDkyIDQuMzYyMDQgOC44MzQ4NCA0LjU1Mzk5IDguNTgzMDJDNi4yNjAyMyA2LjM1OTM4IDguNDIyODggNC40MzAyMiAxMC45OTkzIDIuOTQ0OTVDMTMuNTc1NyAxLjQ1NTQgMTYuMzI3IDAuNTUwNTc3IDE5LjEwMzkgMC4xODM1MjZDMTkuNDI4MSAwLjEzNjU3OCAxOS43NDM4IDAuMTAyNDM0IDIwLjA1MDkgMC4wODEwOTRDMjIuMDU1NyAtMC4wNjgyODcyIDIzLjY1NTMgMC4zMTU4MzYgMjQuNTE2OSAxLjI2MzM0QzI0LjYxOTMgMS4zNzg1OCAyNC43MDg5IDEuNDkzODEgMjQuNzg1NyAxLjYxMzMyWiIgZmlsbD0iIzFCMjQyQyIvPgo8cGF0aCBkPSJNMzQuMTM1OSA0LjQ1MTU2QzM2Ljc4MDUgOS4wMzExNyAzMS40NDQzIDE3LjA1OTMgMjIuMjIyMSAyMi4zODU5QzEyLjk5OTkgMjcuNzEyNCAzLjM3NjY5IDI4LjMxODQgMC43MzYyODcgMjMuNzM4OEMwLjI5NjkzMSAyMi45NzQ4IDAuMDYyMzI0MiAyMi4xMjU1IDAuMDE1NDAyNyAyMS4yMTIxQy0wLjA5OTc2ODIgMjQuMjg5NCAwLjQyOTE2NSAyNy40MTc5IDEuNjYxOTIgMzAuMzg4NEMxLjg0NTM0IDMwLjgzMjMgMi4wNDU4MiAzMS4yNzE5IDIuMjU5MSAzMS43MDcyQzIuMjY3NjMgMzEuNzI0MyAyLjI4MDQzIDMxLjc0NTcgMi4yODg5NiAzMS43NjI3QzMuMDg2NjMgMzMuMTQxMyA0LjI2MzkzIDM0LjIyNTQgNS43MzEyOSAzNS4wMTA3QzEwLjkwNTUgMzcuNzgwNyAxOS42NTQyIDM2LjgyODkgMjcuODM1NiAzMi4xMDQyQzM2LjAxMjcgMjcuMzc5NSA0MS4yMTI1IDIwLjI4MTcgNDEuNDA0NCAxNC40MTc0QzQxLjQ1OTkgMTIuNzYxNCA0MS4xMTQ0IDExLjIwMzYgNDAuMzI1MiA5LjgyNTAyQzQwLjAyNjYgOS4zNzY4OCAzOS43MTUyIDguOTM3MjcgMzkuMzg2OCA4LjUxOUMzNy40NDU5IDYuMDA5NCAzNS4wMzE2IDQuMDExOTUgMzIuMzQ4NiAyLjU4NjQzQzMzLjA5NSAzLjA3NzI1IDMzLjcwMDggMy42OTYxMiAzNC4xMzU5IDQuNDUxNTZDMzQuMTM1OSA0LjQ1MTU2IDM0LjE0MDEgNC40NTU4MyAzNC4xNDAxIDQuNDYwMUwzNC4xMzU5IDQuNDUxNTZaIiBmaWxsPSIjMUIyNDJDIi8+Cjwvc3ZnPgo=" alt="">билайн Pay</a><nav aria-label="Разделы"><a href="#menu">Магазин</a><a href="#wallet">Кошелёк</a><a href="#journey">Как работает</a><a href="#business">Для бизнеса</a><a href="#calculator">Калькулятор</a></nav><button class="cart-open" onclick="cart()">Корзина <span class="count">0</span></button></header>
 <main id="top"><section class="hero"><div class="eyebrow">билайн × АЛЬФА-БАНК / КОНЦЕПЦИЯ</div><h1>связь<br>и товары<br><em>в один тап</em></h1><div class="hero-bottom"><p>Один кошелёк для связи и техники.<br>Гигабайты за оплату с билайн Pay.</p><a class="button cream" href="#menu">Попробовать заказ ↗</a></div><div class="wallet-art" aria-label="Демонстрационная карта билайн Pay"><div>билайн <b>Pay</b><span><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDQiIGhlaWdodD0iNDQiIHZpZXdCb3g9IjAgMCA0NCA0NCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTIxLjk5NjQgNDMuOTk0OUMzNC4xNDMgNDMuOTk0OSA0My45ODk3IDM0LjE0NjMgNDMuOTg5NyAyMS45OTc1QzQzLjk4OTcgOS44NDg2IDM0LjE0MyAwIDIxLjk5NjQgMEM5Ljg0OTc2IDAgMC4wMDI5ODc2NyA5Ljg0ODYgMC4wMDI5ODc2NyAyMS45OTc1QzAuMDAyOTg3NjcgMzQuMTQ2MyA5Ljg0OTc2IDQzLjk5NDkgMjEuOTk2NCA0My45OTQ5WiIgZmlsbD0iI0ZGQzgwMCIvPgo8cGF0aCBkPSJNMzEuNDYxMyAzOC4zODY3QzIzLjk5MjMgNDIuNjk3NCAxNS44OTE5IDQzLjQ3IDEwLjcxNzggNDAuODg3OEMxNy4zNDIyIDQ0LjgzNTcgMjUuODQ3OCA0NS4xNzcyIDMyLjk5NjkgNDEuMDVDNDAuMTQ2MSAzNi45MTg1IDQ0LjEwNDUgMjkuMzgxMiA0My45OTc5IDIxLjY2ODhDNDMuNjQ4MSAyNy40NDM1IDM4LjkzMDQgMzQuMDc2IDMxLjQ2MTMgMzguMzg2N1oiIGZpbGw9IiMxQjI0MkMiLz4KPHBhdGggZD0iTTI0Ljc4NTcgMS42MTMzMkMyNi4zIDQuMjMzODkgMjIuNjQwMSA5LjE4NDgyIDE2LjYwODUgMTIuNjYzM0MxMC41NzcgMTYuMTQxNyA0LjQ2NDQyIDE2Ljg0MTcgMi45NTAxMyAxNC4yMTY4QzIuODg2MTUgMTQuMDkzMSAyLjgyNjQzIDEzLjk1NjUgMi43ODM3NyAxMy44MTU2QzIuMzkxMzQgMTIuNTk1IDIuODYwNTUgMTEuMDE1OCAzLjk5MDkzIDkuMzUxMjdDNC4xNzQzNSA5LjA5MDkyIDQuMzYyMDQgOC44MzQ4NCA0LjU1Mzk5IDguNTgzMDJDNi4yNjAyMyA2LjM1OTM4IDguNDIyODggNC40MzAyMiAxMC45OTkzIDIuOTQ0OTVDMTMuNTc1NyAxLjQ1NTQgMTYuMzI3IDAuNTUwNTc3IDE5LjEwMzkgMC4xODM1MjZDMTkuNDI4MSAwLjEzNjU3OCAxOS43NDM4IDAuMTAyNDM0IDIwLjA1MDkgMC4wODEwOTRDMjIuMDU1NyAtMC4wNjgyODcyIDIzLjY1NTMgMC4zMTU4MzYgMjQuNTE2OSAxLjI2MzM0QzI0LjYxOTMgMS4zNzg1OCAyNC43MDg5IDEuNDkzODEgMjQuNzg1NyAxLjYxMzMyWiIgZmlsbD0iIzFCMjQyQyIvPgo8cGF0aCBkPSJNMzQuMTM1OSA0LjQ1MTU2QzM2Ljc4MDUgOS4wMzExNyAzMS40NDQzIDE3LjA1OTMgMjIuMjIyMSAyMi4zODU5QzEyLjk5OTkgMjcuNzEyNCAzLjM3NjY5IDI4LjMxODQgMC43MzYyODcgMjMuNzM4OEMwLjI5NjkzMSAyMi45NzQ4IDAuMDYyMzI0MiAyMi4xMjU1IDAuMDE1NDAyNyAyMS4yMTIxQy0wLjA5OTc2ODIgMjQuMjg5NCAwLjQyOTE2NSAyNy40MTc5IDEuNjYxOTIgMzAuMzg4NEMxLjg0NTM0IDMwLjgzMjMgMi4wNDU4MiAzMS4yNzE5IDIuMjU5MSAzMS43MDcyQzIuMjY3NjMgMzEuNzI0MyAyLjI4MDQzIDMxLjc0NTcgMi4yODg5NiAzMS43NjI3QzMuMDg2NjMgMzMuMTQxMyA0LjI2MzkzIDM0LjIyNTQgNS43MzEyOSAzNS4wMTA3QzEwLjkwNTUgMzcuNzgwNyAxOS42NTQyIDM2LjgyODkgMjcuODM1NiAzMi4xMDQyQzM2LjAxMjcgMjcuMzc5NSA0MS4yMTI1IDIwLjI4MTcgNDEuNDA0NCAxNC40MTc0QzQxLjQ1OTkgMTIuNzYxNCA0MS4xMTQ0IDExLjIwMzYgNDAuMzI1MiA5LjgyNTAyQzQwLjAyNjYgOS4zNzY4OCAzOS43MTUyIDguOTM3MjcgMzkuMzg2OCA4LjUxOUMzNy40NDU5IDYuMDA5NCAzNS4wMzE2IDQuMDExOTUgMzIuMzQ4NiAyLjU4NjQzQzMzLjA5NSAzLjA3NzI1IDMzLjcwMDggMy42OTYxMiAzNC4xMzU5IDQuNDUxNTZDMzQuMTM1OSA0LjQ1MTU2IDM0LjE0MDEgNC40NTU4MyAzNC4xNDAxIDQuNDYwMUwzNC4xMzU5IDQuNDUxNTZaIiBmaWxsPSIjMUIyNDJDIi8+Cjwvc3ZnPgo=" alt=""></span></div><i>ДЕМОБАЛАНС КОШЕЛЬКА</i><strong class="hero-balance balance">15 000 ₽</strong><div class="card-bottom">•• 2026 <span>Альфа-Банк</span></div></div><span class="hero-stamp">НА СВЯЗИ.<br>ВСЕГДА.<br>ВЕЗДЕ.</span></section>
-<section id="wallet" class="section wallet-section"><div><div class="eyebrow">01 / БОЛЬШЕ, ЧЕМ ОПЛАТА</div><h2>Плати за связь.<br>Получай гигабайты.</h2><p>Пополняй кошелёк в приложении билайна, оплачивай тариф и покупай технику без повторного ввода реквизитов.</p><small>Демонстрационная концепция. Выпуск, идентификация, доплата картой и условия бонусов требуют согласования с банком.</small></div><div class="benefits"><article><span>+ГБ</span><h3>Бонус за оплату</h3><p>За каждые полные 100 ₽ за услугу — 1 ГБ. За каждое устройство — 5 ГБ при оплате с кошелька.</p></article><article><span>↗</span><h3>Без пластика</h3><p>Кошелёк работает в телефоне. Карту можно заказать отдельно. Если денег не хватает, доплати картой.</p></article><article class="wallet-control"><span>◉</span><h3>Попробуй кошелёк</h3><p>Демобаланс <b class="balance"></b> · <b id="bonus"></b></p><button id="topup">Пополнить на 1 000 ₽</button> <button class="dark" onclick="wallet()">История и пополнение</button><small>Виртуальные деньги, без банковских операций.</small></article></div></section>
+<section id="wallet" class="section wallet-section"><div><div class="eyebrow">01 / БОЛЬШЕ, ЧЕМ ОПЛАТА</div><h2>Плати за связь.<br>Получай гигабайты.</h2><p>Пополняй кошелёк в приложении билайна, оплачивай тариф и покупай технику без повторного ввода реквизитов.</p><small>Демонстрационная концепция. Выпуск, идентификация, доплата картой и условия бонусов требуют согласования с банком.</small></div><div class="benefits"><article><span>+ГБ</span><h3>Бонус за оплату</h3><p>За каждые полные 100 ₽ за услугу — 1 ГБ. За каждое устройство — 5 ГБ при оплате с кошелька.</p></article><article><span>↗</span><h3>Без пластика</h3><p>Кошелёк работает в телефоне. Карту можно заказать отдельно. Если денег не хватает, доплати картой.</p></article><article class="wallet-control"><span>◉</span><h3>Попробуй кошелёк</h3><p>Демобаланс <b class="balance"></b> · <b id="bonus"></b></p><button id="topup">Пополнить кошелёк</button> <button class="dark" onclick="openWallet()">Управление кошельком ↗</button><small>Виртуальные деньги, без банковских операций.</small></article></div></section>
 <section id="menu" class="section"><div class="section-heading"><div><div class="eyebrow">02 / СОБЕРИ СВОЙ ЗАКАЗ</div><h2>Связь и товары</h2></div><p>Рабочий демозаказ без списаний.<br>Цены и ассортимент — для примера.</p></div><div class="menu-tools"><div class="filters" aria-label="Категории"></div><input id="search" type="search" placeholder="Найти товар или услугу" aria-label="Поиск по каталогу"></div><div id="products" class="products"></div><p class="links"><a href="https://moskva.beeline.ru/shop/catalog/actions/novelty/kategoriia-smartfony/" target="_blank">Новинки билайна ↗</a>　<a href="https://moskva.beeline.ru/shop/catalog/planshety/planshety-3/" target="_blank">Планшеты ↗</a></p><p id="empty-search" hidden>Ничего не нашли. Попробуйте другое название.</p></section>
 <section id="journey" class="section" aria-labelledby="journey-title">
   <div class="eyebrow">03 / ПУТЬ КЛИЕНТА</div>
@@ -333,12 +347,12 @@ const journeys=[
     {title:"Готово",zone:"билайн · offline",screen:"offline_done",desc:"В приложении отображается чек за покупку в салоне и количество начисленных гигабайтов.",metricPartner:"Покупка и бонусы отражены в одном чеке",metricBank:"Бесшовный офлайн-сценарий билайн Pay"},
   ]
 }},
-{id:"manage",group:"capability",label:"Управление",desc:"Управление кошельком билайн Pay в профиле клиента",steps:[
-  {title:"Доступ в профиле",zone:"билайн",screen:"profile_access",desc:"В профиле доступны остатки пакетов связи, бонусы и кошелёк. Баланс номера учитывается отдельно.",metricPartner:"Кошелёк всегда под рукой в приложении билайна",metricBank:"Регулярные заходы в билайн Pay"},
-  {title:"Управление кошельком",zone:"Кошелёк",screen:"wallet_home",desc:"На главном экране кошелька доступны баланс, история операций, пополнение и управление.",metricPartner:"Прозрачный баланс бонусов и история операций",metricBank:"Вовлечённость в кошелёк"},
-  {title:"Пополнение / перевод",zone:"Кошелёк",screen:"wallet_topup",desc:"Пополнить со счёта в другом банке, со счёта в Альфа-Банке или настроить автопополнение.",metricPartner:"Пополнение в пару тапов — деньги готовы к покупке",metricBank:"Рост остатков на кошельке"},
-  {title:"Действия с картой",zone:"Кошелёк",screen:"wallet_actions",desc:"Клиент управляет картой, автопополнением и доступом к реквизитам.",metricPartner:"Полное самообслуживание по карте",metricBank:"Снижение нагрузки на поддержку"},
-  {title:"Реквизиты",zone:"Кошелёк",screen:"wallet_requisites",desc:"Демонстрационные реквизиты виртуальной карты. Реальные данные не используются.",metricPartner:"Реквизиты под рукой для любых платежей",metricBank:"Удобство использования кошелька"},
+{id:"manage",group:"capability",label:"Управление кошельком",desc:"Баланс, пополнение, перевод, действия и история xWallet",steps:[
+  {title:"Главный экран xWallet",zone:"билайн / xWallet",screen:"wallet_home",desc:"Клиент открывает кошелёк из профиля билайна. Первый вход предусматривает идентификацию и установку кода, повторный — код входа. На главной доступны баланс, действия и история.",metricPartner:"Оплата связи и техники всегда под рукой в приложении билайна",metricBank:"Регулярное использование кошелька повышает вовлечённость"},
+  {title:"Пополнение кошелька",zone:"xWallet",screen:"wallet_topup",desc:"Цифровой кошелёк пополняется через С2B из другого банка, карта с пластиком — переводом между своими счетами. Сумма, банк, подтверждение и чек.",metricPartner:"Деньги на следующую покупку доступны в пару тапов",metricBank:"Пополнения поддерживают остатки на кошельках"},
+  {title:"Переводы",zone:"xWallet",screen:"wallet_transfer",desc:"Перевод на свой xWallet доступен как пополнение. Исходящий перевод с цифровой карты требует выпуска пластика; с пластиком — по номеру телефона или карты, с подтверждением.",metricPartner:"Единый клиентский путь без выхода из приложения",metricBank:"Понятная продуктовая модель и движение средств"},
+  {title:"Действия по кошельку",zone:"xWallet",screen:"wallet_actions",desc:"Клиент меняет ПИН-код с подтверждением, замораживает или размораживает карту. Автопополнение показано отдельно как развитие концепции.",metricPartner:"Самообслуживание снижает нагрузку на поддержку",metricBank:"Кошелёк становится постоянным платёжным сервисом"},
+  {title:"История и реквизиты",zone:"xWallet",screen:"wallet_history",desc:"Все демооперации отображаются в истории, а реквизиты доступны без повторного входа. Номер карты и код вымышленные.",metricPartner:"Прозрачность повышает доверие пользователя",metricBank:"История помогает удерживать клиента в xWallet"},
 ]},
 ];
 
@@ -354,7 +368,8 @@ const goods=[
 ['Infinix NOTE 60','8/256 ГБ · чёрный',33999],
 ['Infinix NOTE 60 Pro','8/256 ГБ · синий',40999]]
 const catalog=[...goods.map(([name,desc,price],i)=>({name,desc,price,cat:i>=3&&i<=5?'Планшеты':'Смартфоны',img:'g'+i})),...items.map(([name,desc,price,img,cat])=>({name,desc,price,img,cat:cat==='связь'?'Связь':cat==='для дома'?'Для дома':'В поездке',service:true}))];
-const fresh=()=>({balance:15000,gb:0,cart:{},logs:[],number:150,auto:false,frozen:false});
+const fresh=()=>({balance:15000,gb:0,cart:{},logs:[],number:150,auto:false,frozen:false,spentMonth:0,spentPeriod:''});
+let manageType='digital',manageSub='',managePending=null;
 let state=fresh(),category='Все',selectedJourney=0,step=0,journeyVariant='online',timer,receipt=null,method='Самовывоз',bankCard=0,fill=false,quick=null,real=false;
 const dialog=$('#cart-dialog'),C=()=>quick||state.cart,ids=c=>Object.keys(c).map(Number),total=c=>ids(c).reduce((a,i)=>a+catalog[i].price*c[i],0),bonus=c=>ids(c).reduce((a,i)=>a+(catalog[i].service?Math.floor(catalog[i].price/100):5)*c[i],0)
 function toast(t){$('#toast').textContent=t;$('#toast').classList.add('show');clearTimeout(timer);timer=setTimeout(()=>$('#toast').classList.remove('show'),2100)}
@@ -364,8 +379,12 @@ function show(t,html){$('#cart-title').textContent=t;$('#cart-body').innerHTML=h
 $('.close').onclick=()=>dialog.close()
 function entry(t,v){state.logs.unshift('<div class="line"><div>'+t+'<br><small>Остаток '+money(state.balance)+'</small></div><b>'+(v>0?'+':'')+money(v)+'</b></div>')}
 function credit(v,from='Пополнение'){if(!Number.isInteger(v)||v<1||v>15000)return;state.balance+=v;entry(from,v);update();journey();toast('Зачислено '+money(v))}
-$('#topup').onclick=()=>credit(1000)
-function wallet(){show('билайн Pay',`<div class="total">${money(state.balance)} · ${state.gb} ГБ</div><form onsubmit="event.preventDefault();credit(Number($('#sum').value));wallet()"><label>Сумма пополнения, ₽<input type="number" id="sum" min="1" max="15000" value="1000" required></label><button class="wide">Пополнить по СБП · демо</button></form><h3>История операций</h3>`+state.logs.map(l=>l.replace(/<(?!(?:div class="line"|\/div|br|small|\/small|b|\/b)>)/g,'&lt;')).join('')+'<p>Стартовый баланс 15 000 ₽</p>')}
+$('#topup').onclick=()=>openWallet(1)
+function openWallet(n=0){dialog.close();quick=null;real=false;selectFlow(4);jump(n);scrollPhone()}
+function manageTypeSet(t){manageType=t;selectFlow(4);scrollPhone()}
+function manageView(v){manageSub=v;journey()}
+function manageGoHome(){jump(0)}
+function wallet(){openWallet(4)}
 function menu(){
  const q=$('#search').value.toLowerCase().trim()
  $('.filters').innerHTML=['Все','Смартфоны','Планшеты','Связь','Для дома','В поездке','Хватит в кошельке'].map(c=>`<button onclick="category='${c}';menu()" class="${category===c?'active':''}">${c}</button>`).join('')
@@ -379,8 +398,8 @@ function cart(){const c=state.cart
 const steps=()=>journeys[selectedJourney].variants?.[journeyVariant]||journeys[selectedJourney].steps
 function scrollPhone(){const el=$('.journey-device-stage');if(window.innerWidth<=800){window.scrollTo({top:Math.max(0,window.scrollY+el.getBoundingClientRect().top-$('header').getBoundingClientRect().height-8),behavior:'instant'})}else el.scrollIntoView({block:'center',behavior:'smooth'})}
 function start(f,i){dialog.close();quick=i===undefined?null:{[i]:1};real=true;selectFlow(f);scrollPhone()}
-function selectFlow(f,v='online'){selectedJourney=f;journeyVariant=v;step=0;receipt=null;fill=false;bankCard=0;method='Самовывоз';journey()}
-function jump(s){step=Math.max(0,Math.min(s,steps().length-1));journey();if(window.innerWidth<=800)scrollPhone()}
+function selectFlow(f,v='online'){manageSub='';managePending=null;selectedJourney=f;journeyVariant=v;step=0;receipt=null;fill=false;bankCard=0;method='Самовывоз';journey()}
+function jump(s){manageSub='';managePending=null;step=Math.max(0,Math.min(s,steps().length-1));journey();if(window.innerWidth<=800)scrollPhone()}
 const next=()=>jump(step+1)
 const btn=(t,a='next()',cl='')=>`<button class="${cl}" onclick="${a}">${t}</button>`
 const box=t=>'<div class="unit">'+t+'</div>'
@@ -389,7 +408,8 @@ function quote(){
  if(receipt)return receipt
  const c=total(C())?{...C()}:{0:1},price=total(c),newWallet=selectedJourney===0||selectedJourney===2
  const before=newWallet?0:state.balance,add=newWallet?Math.min(15000,price):fill?Math.min(15000,Math.max(0,price-before)):0
- const w=Math.min(before+add,price)
+ const month=new Date().toISOString().slice(0,7);const spent=newWallet?0:(state.spentPeriod===month?(state.spentMonth||0):0);
+ const w=Math.min(before+add,price,15000,Math.max(0,40000-spent))
  return {c,price,before,add,w,extra:price-w,after:before+add-w,gb:w?bonus(c):0,newWallet}
 }
 function settle(){
@@ -399,7 +419,7 @@ function settle(){
  if(!real&&!total(C())){receipt=q;next();return}
  if(q.newWallet){state.balance=0;state.gb=0;state.frozen=false;state.auto=false;entry('Открыт новый демокошелёк · ниже история предыдущего',0)}
  if(q.add){state.balance+=q.add;entry('Пополнение',q.add)}
- state.balance=q.after;state.gb+=q.gb;state.number+=500*(q.c[9]||0)
+ const month=new Date().toISOString().slice(0,7);if(q.newWallet||state.spentPeriod!==month){state.spentPeriod=month;state.spentMonth=0}state.spentMonth=(state.spentMonth||0)+q.w;state.balance=q.after;state.gb+=q.gb;state.number+=500*(q.c[9]||0)
  entry(ids(q.c).map(i=>catalog[i].name+' × '+q.c[i]).join(', ')+'<br>С карты '+money(q.extra)+' · +'+q.gb+' ГБ',-q.w)
  if(state.auto&&state.balance<500&&!q.newWallet){state.balance+=1000;entry('Автопополнение',1000);q.refilled=true}if(!quick)state.cart={};quick=null;real=false;receipt=q;update();next()
 }
@@ -433,40 +453,84 @@ function journey(){
  case 'qr_loyalty':body=bank(q.before)+box('<div class="qr">'+Array.from({length:441},(_,i)=>'<i class="'+(Math.sin(i*7)>0?'white':'')+'"></i>').join('')+'</div>Образец кода · не для оплаты')+btn('Показать код кассиру');break
  case 'cashier':body=summary+split+pay;break
  case 'paid':case 'pay_bonus':case 'offline_done':body=done;break
- case 'profile_access':body=box('<b>привет, Алексей!</b>+7 900 ••• 00 01<br>Баланс номера '+money(state.number)+'<hr>50 ГБ · 100 минут<br>Бонусы +'+state.gb+' ГБ')+bank(state.balance)+btn('Открыть билайн Pay');break
- case 'wallet_home':body=bank(state.balance)+btn('Пополнить')+btn('Перевести','transfer()','alt')+btn('Действия с картой','jump(3)','alt')+btn('История операций','wallet()','alt');break
- case 'wallet_topup':body=bank(state.balance)+'<select id="fund"><option>Из другого банка по СБП</option><option>Со счёта в Альфа-Банке</option></select><label>Сумма, ₽<input type="number" id="amt" value="1000"></label>'+btn('Пополнить','addPhone()')+autoBtn();break
- case 'wallet_actions':body=bank(state.balance)+btn('Реквизиты карты')+btn('Изменить ПИН-код',"demoPin()",'alt')+autoBtn()+btn(state.frozen?'Разморозить':'Заморозить',"state.frozen=!state.frozen;update();journey()",'alt')+btn('Тарифы и условия',"toast('Условия подлежат согласованию с банком')",'alt')+btn('Завершить демосценарий','endDemo()','alt');break
- case 'wallet_requisites':body=bank(state.balance)+box('Номер карты<b>4790 12•• •••• 4567</b>Срок действия 08/29<br>CVC <span id="cv">•••</span>')+btn('Показать / скрыть CVC',"$('#cv').textContent=$('#cv').textContent==='•••'?'123':'•••'")+btn('Скопировать реквизиты','copyDemo()','alt');break
+ case 'wallet_home':body=manageHome();break
+ case 'wallet_topup':body=manageTopup();break
+ case 'wallet_transfer':body=manageTransfer();break
+ case 'wallet_actions':body=manageSettings();break
+ case 'wallet_history':body=manageHistory();break
  }
  $('#journey-tabs').innerHTML=journeys.map((v,i)=>btn(v.label,'selectFlow('+i+')',selectedJourney===i?'active':'')).join('')
- $('#journey-variants').hidden=!j.variants
- $('#journey-variants').innerHTML=j.variants?['online','offline'].map((v,i)=>btn(i?'На кассе':'В приложении',"selectFlow(3,'"+v+"')",journeyVariant===v?'active':'')).join(''):''
+ $('#journey-variants').hidden=!j.variants&&selectedJourney!==4
+ $('#journey-variants').innerHTML=selectedJourney===4?btn('Цифровая карта',"manageTypeSet('digital')",manageType==='digital'?'active':'')+btn('Карта с пластиком',"manageTypeSet('plastic')",manageType==='plastic'?'active':''):j.variants?['online','offline'].map((v,i)=>btn(i?'На кассе':'В приложении',"selectFlow(3,'"+v+"')",journeyVariant===v?'active':'')).join(''):''
  $('#steps').innerHTML=list.map((v,i)=>btn(String(i+1).padStart(2,'0')+' / '+v.title,'jump('+i+')',i===step?'active':'')).join('')
  const active=$('#steps .active');$('#steps').scrollLeft=Math.max(0,active.offsetLeft-$('#steps').offsetLeft-10)
  $('#journey-phone-mark').innerHTML='<img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDQiIGhlaWdodD0iNDQiIHZpZXdCb3g9IjAgMCA0NCA0NCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTIxLjk5NjQgNDMuOTk0OUMzNC4xNDMgNDMuOTk0OSA0My45ODk3IDM0LjE0NjMgNDMuOTg5NyAyMS45OTc1QzQzLjk4OTcgOS44NDg2IDM0LjE0MyAwIDIxLjk5NjQgMEM5Ljg0OTc2IDAgMC4wMDI5ODc2NyA5Ljg0ODYgMC4wMDI5ODc2NyAyMS45OTc1QzAuMDAyOTg3NjcgMzQuMTQ2MyA5Ljg0OTc2IDQzLjk5NDkgMjEuOTk2NCA0My45OTQ5WiIgZmlsbD0iI0ZGQzgwMCIvPgo8cGF0aCBkPSJNMzEuNDYxMyAzOC4zODY3QzIzLjk5MjMgNDIuNjk3NCAxNS44OTE5IDQzLjQ3IDEwLjcxNzggNDAuODg3OEMxNy4zNDIyIDQ0LjgzNTcgMjUuODQ3OCA0NS4xNzcyIDMyLjk5NjkgNDEuMDVDNDAuMTQ2MSAzNi45MTg1IDQ0LjEwNDUgMjkuMzgxMiA0My45OTc5IDIxLjY2ODhDNDMuNjQ4MSAyNy40NDM1IDM4LjkzMDQgMzQuMDc2IDMxLjQ2MTMgMzguMzg2N1oiIGZpbGw9IiMxQjI0MkMiLz4KPHBhdGggZD0iTTI0Ljc4NTcgMS42MTMzMkMyNi4zIDQuMjMzODkgMjIuNjQwMSA5LjE4NDgyIDE2LjYwODUgMTIuNjYzM0MxMC41NzcgMTYuMTQxNyA0LjQ2NDQyIDE2Ljg0MTcgMi45NTAxMyAxNC4yMTY4QzIuODg2MTUgMTQuMDkzMSAyLjgyNjQzIDEzLjk1NjUgMi43ODM3NyAxMy44MTU2QzIuMzkxMzQgMTIuNTk1IDIuODYwNTUgMTEuMDE1OCAzLjk5MDkzIDkuMzUxMjdDNC4xNzQzNSA5LjA5MDkyIDQuMzYyMDQgOC44MzQ4NCA0LjU1Mzk5IDguNTgzMDJDNi4yNjAyMyA2LjM1OTM4IDguNDIyODggNC40MzAyMiAxMC45OTkzIDIuOTQ0OTVDMTMuNTc1NyAxLjQ1NTQgMTYuMzI3IDAuNTUwNTc3IDE5LjEwMzkgMC4xODM1MjZDMTkuNDI4MSAwLjEzNjU3OCAxOS43NDM4IDAuMTAyNDM0IDIwLjA1MDkgMC4wODEwOTRDMjIuMDU1NyAtMC4wNjgyODcyIDIzLjY1NTMgMC4zMTU4MzYgMjQuNTE2OSAxLjI2MzM0QzI0LjYxOTMgMS4zNzg1OCAyNC43MDg5IDEuNDkzODEgMjQuNzg1NyAxLjYxMzMyWiIgZmlsbD0iIzFCMjQyQyIvPgo8cGF0aCBkPSJNMzQuMTM1OSA0LjQ1MTU2QzM2Ljc4MDUgOS4wMzExNyAzMS40NDQzIDE3LjA1OTMgMjIuMjIyMSAyMi4zODU5QzEyLjk5OTkgMjcuNzEyNCAzLjM3NjY5IDI4LjMxODQgMC43MzYyODcgMjMuNzM4OEMwLjI5NjkzMSAyMi45NzQ4IDAuMDYyMzI0MiAyMi4xMjU1IDAuMDE1NDAyNyAyMS4yMTIxQy0wLjA5OTc2ODIgMjQuMjg5NCAwLjQyOTE2NSAyNy40MTc5IDEuNjYxOTIgMzAuMzg4NEMxLjg0NTM0IDMwLjgzMjMgMi4wNDU4MiAzMS4yNzE5IDIuMjU5MSAzMS43MDcyQzIuMjY3NjMgMzEuNzI0MyAyLjI4MDQzIDMxLjc0NTcgMi4yODg5NiAzMS43NjI3QzMuMDg2NjMgMzMuMTQxMyA0LjI2MzkzIDM0LjIyNTQgNS43MzEyOSAzNS4wMTA3QzEwLjkwNTUgMzcuNzgwNyAxOS42NTQyIDM2LjgyODkgMjcuODM1NiAzMi4xMDQyQzM2LjAxMjcgMjcuMzc5NSA0MS4yMTI1IDIwLjI4MTcgNDEuNDA0NCAxNC40MTc0QzQxLjQ1OTkgMTIuNzYxNCA0MS4xMTQ0IDExLjIwMzYgNDAuMzI1MiA5LjgyNTAyQzQwLjAyNjYgOS4zNzY4OCAzOS43MTUyIDguOTM3MjcgMzkuMzg2OCA4LjUxOUMzNy40NDU5IDYuMDA5NCAzNS4wMzE2IDQuMDExOTUgMzIuMzQ4NiAyLjU4NjQzQzMzLjA5NSAzLjA3NzI1IDMzLjcwMDggMy42OTYxMiAzNC4xMzU5IDQuNDUxNTZDMzQuMTM1OSA0LjQ1MTU2IDM0LjE0MDEgNC40NTU4MyAzNC4xNDAxIDQuNDYwMUwzNC4xMzU5IDQuNDUxNTZaIiBmaWxsPSIjMUIyNDJDIi8+Cjwvc3ZnPgo=" alt="">'
- $('#journey-screen-title').textContent=a.zone+' · демо'
+ $('#journey-screen-title').textContent=selectedJourney===4?'Управление кошельком':a.zone+' · демо'
  const ribbon=selectedJourney!==4&&!['ga_checkout','shop_product','cart','paid','offline_done','pay_bonus'].includes(s)?'<p class="order-note">'+first.name+(ids(c).length>1?' и ещё '+(ids(c).length-1):'')+' · '+money(q.price)+'</p>':''
- $('#journey-phone-content').innerHTML='<div class="ph"><h3>'+a.title+'</h3>'+ribbon+body+'</div>'
+ $('#journey-phone-content').innerHTML='<div class="ph '+(selectedJourney===4?'manage-screen':'')+'">'+(s==='wallet_home'?'':'<h3>'+a.title+'</h3>')+ribbon+body+'</div>'
  $('#journey-phone-content').scrollTop=0
  $('#journey-step-counter').textContent=String(step+1).padStart(2,'0')+' / '+String(list.length).padStart(2,'0')
  $('#prev-step').disabled=!step
  $('#next-step').disabled=step===list.length-1
- $('#step-detail').innerHTML=`<div class="eyebrow">${a.zone} · ${step+1} / ${list.length}</div><h3>${a.title}</h3><p>${a.desc}</p><small><b>Клиенту и билайну</b><br>${a.metricPartner}</small><small><b>Альфа-Банку</b><br>${a.metricBank}</small><small class="journey-hypothesis">${selectedJourney===4?'Управление демобалансом':receipt?'Демонстрационный чек':real||total(C())?'Ваш заказ · '+money(q.price)+(q.newWallet?' · при оплате будет открыт отдельный демокошелёк с нулевым начальным остатком.':''):'Пример без изменения баланса'}<br>Стрелки показывают шаги. Подтверждение оплаты доступно на экране телефона.</small>`
+ $('#step-detail').innerHTML=`<div class="eyebrow">${a.zone} · ${step+1} / ${list.length}</div><h3>${a.title}</h3><p>${a.desc}</p><small><b>Клиенту и билайну</b><br>${a.metricPartner}</small><small><b>Альфа-Банку</b><br>${a.metricBank}</small><small class="journey-hypothesis">${selectedJourney===4?'Управление демобалансом':receipt?'Демонстрационный чек':real||total(C())?'Ваш заказ · '+money(q.price)+(q.newWallet?' · при оплате будет открыт отдельный демокошелёк с нулевым начальным остатком.':''):'Пример без изменения баланса'}<br>${selectedJourney===4?'Нажимайте быстрые действия на экране телефона.':'Стрелки показывают шаги. Подтверждение оплаты доступно на экране телефона.'}</small>`
 }
 function autoBtn(){return btn((state.auto?'Отключить':'Включить')+' автопополнение · 1 000 ₽ при остатке ниже 500 ₽','state.auto=!state.auto;update();journey()','alt')}
-function addPhone(){let v=Number($('#amt').value),t=$('#fund').value;if(!Number.isInteger(v)||v<1||v>15000)return toast('Введите от 1 до 15 000 ₽');credit(v,t);jump(1)}
-function transfer(){show('Перевод по СБП',`<p>Демополучатель · +7 900 ••• 00 02</p><form onsubmit="event.preventDefault();sendDemo()"><input type="number" id="tr" min="1" max="${state.balance}" value="100" required><button class="wide">Перевести в демо</button></form>`)}
-function sendDemo(){let v=Number($('#tr').value);if(state.frozen||v>state.balance||v<=0||!Number.isInteger(v))return toast('Проверь сумму и статус кошелька');state.balance-=v;entry('Перевод',-v);dialog.close();update();journey()}
-function demoPin(){show('Смена ПИН-кода','<p>Для примера используется вымышленный код. Вводить свой ПИН не нужно.</p><button class="wide" onclick="dialog.close();toast(\'ПИН изменён в демо\')">Подтвердить учебный код 4821</button>')}
-function endDemo(){show('Завершить демосценарий?','<p>Завершить сценарий управления и вернуться в профиль?</p><button class="wide" onclick="dialog.close();jump(0)">Завершить просмотр</button>')}
+function manageBack(){return btn('← На главный экран','jump(0)','manage-back')}
+function manageBackStep(){return btn('← Назад',"manageView('')",'manage-back')}
+function mcard(){return '<div class="manage-balance"><small>XWALLET · '+(manageType==='digital'?'ЦИФРОВАЯ КАРТА':'КАРТА С ПЛАСТИКОМ')+'</small><strong>'+money(state.balance)+'</strong><span>Доступный баланс · •• 4567</span>'+(state.frozen?'<span class="manage-frozen">Карта и оплаты заморожены</span>':'')+'</div>'}
+function logHTML(n=99){return state.logs.length?state.logs.slice(0,n).map(l=>l.replace(/<(?!(?:div class="line"|\/div|br|small|\/small|b|\/b)>)/g,'&lt;')).join(''):'<p>Пока нет операций</p>'}
+function manageHome(){
+ const d=manageType==='digital';
+ if(manageSub==='access')return box('<b>Профиль билайна</b>+7 900 ••• 00 01<br>Управление кошельком')+btn('Первый вход',"manageView('verify')")+btn('Повторный вход',"manageView('login')",'alt')+manageBackStep();
+ if(manageSub==='verify')return manageBackStep()+box('<b>Подтверждение клиента</b>'+(d?'Номер телефона · +7 900 ••• 00 01':'Номер карты · •• 4567')+'<br>Подставлены тестовые данные')+btn('Продолжить',"manageView('otp')");
+ if(manageSub==='otp')return box('<b>Введите код из СМС</b>Тестовый код · 4 8 2 1<br>Реальное СМС не отправляется')+btn('Подтвердить учебный код',"manageView('create-pin')");
+ if(manageSub==='create-pin')return box('<b>Придумайте код для входа</b>Учебный код · • • • •')+btn('Установить демо-код',"manageView('repeat-pin')");
+ if(manageSub==='repeat-pin')return box('<b>Повторите код для входа</b>Учебный код · • • • •')+btn('Подтвердить и войти',"manageView('')");
+ if(manageSub==='login')return manageBackStep()+box('<b>Введите код для входа</b>Тестовый код · • • • •')+btn('Войти в демо',"manageView('')")+btn('Вход по СМС на новом устройстве',"manageView('otp')",'alt');
+ return mcard()+'<div class="manage-grid">'+btn('Пополнить','jump(1)','alt')+btn('Перевести','jump(2)','alt')+btn('История','jump(4)','alt')+btn('Действия','jump(3)','alt')+'</div><div class="manage-mini"><span>Бонусы за покупки</span><b>'+state.gb+' ГБ</b></div><h4 class="manage-history-title">История</h4><div class="manage-history">'+logHTML(2)+'</div>'+btn('Вход из профиля билайна ↗',"manageView('access')",'alt');
+}
+function manageTopup(){
+ if(manageSub==='confirm')return manageBackStep()+box('<b>Подтверждение пополнения</b>Сумма '+money(managePending.amount)+'<hr>Банк списания: '+managePending.bank+'<br>Получатель: свой xWallet · •• 4567')+btn('Подтвердить пополнение','manageTopupDone()');
+ if(manageSub==='done')return manageReceipt('Кошелёк пополнен');
+ const d=manageType==='digital';
+ return manageBack()+mcard()+'<label>Способ пополнения<select id="fund"><option>'+(d?'С карты любого банка · C2B':'Между своими счетами · Me2Me')+'</option><option>Со счёта в Альфа-Банке</option></select></label><label>Банк списания<select id="fund-bank"><option>Альфа-Банк</option><option>Т-Банк</option><option>Сбербанк</option><option>Другой банк</option></select></label><label>Сумма, ₽<input type="number" id="amt" min="1" max="15000" value="1000" inputmode="numeric"></label><p class="manage-foot">До 15 000 ₽ за одно пополнение.</p>'+btn('Продолжить','addPhone()');
+}
+function addPhone(){let v=Number($('#amt').value);if(!Number.isInteger(v)||v<1||v>15000)return toast('Введите от 1 до 15 000 ₽');managePending={amount:v,bank:$('#fund-bank').value,kind:$('#fund').value};manageView('confirm')}
+function manageTopupDone(){const p=managePending;if(manageSub!=='confirm'||!p)return;manageSub='done';credit(p.amount,'Пополнение · '+p.bank);journey()}
+function manageReceipt(t){return box('<b>✓ '+t+'</b><strong class="receipt-sum">'+money(managePending.amount)+'</strong><br>Баланс '+money(state.balance))+btn('На главную','jump(0)')+btn('История операций','jump(4)','alt')}
+function manageTransfer(){
+ const d=manageType==='digital';
+ if(manageSub==='plastic')return manageBackStep()+box('<b>Для исходящего перевода нужен пластик</b>Получите пластиковую карту, чтобы перейти к сценарию переводов. Оформление доставки — целевой сценарий.')+btn('Демо заказа карты',"manageView('delivery')",'alt')+btn('Вернуться к пополнению','jump(1)');
+ if(manageSub==='delivery')return manageBackStep()+box('<b>Оформление доставки · демо</b>Выберите условный адрес и время встречи. Реальные данные не запрашиваем.')+btn('Назначить демовстречу',"manageView('delivery-done')");
+ if(manageSub==='delivery-done')return box('<b>✓ Встреча назначена в демо</b>Карту можно активировать после получения. Это иллюстрация будущего сценария.')+btn('На главную','jump(0)');
+ if(manageSub==='choose-out')return manageBackStep()+box('<b>Кому перевести?</b>Из xWallet · •• 4567')+btn('По номеру телефона',"manageView('phone')")+btn('По номеру карты',"manageView('card')",'alt');
+ if(manageSub==='phone'||manageSub==='card')return manageBackStep()+box('<b>Получатель · демо</b>'+(manageSub==='phone'?'По телефону +7 900 ••• 00 02':'Карта •• 3546')+'<br>Демо получатель')+'<label>Банк получателя<select id="transfer-bank"><option>Альфа-Банк</option><option>Т-Банк</option><option>Другой банк</option></select></label><label>Сумма, ₽<input type="number" id="transfer-amount" min="1" max="'+state.balance+'" value="1500" inputmode="numeric"></label>'+btn('Далее','prepareOutgoing()');
+ if(manageSub==='confirm-out')return manageBackStep()+box('<b>Подтверждение перевода</b>Из xWallet · •• 4567<hr>'+money(managePending.amount)+'<br>'+managePending.kind+' · '+managePending.bank)+btn('Подтвердить',"manageView('otp-out')");
+ if(manageSub==='otp-out')return box('<b>Введите код из СМС</b>Тестовый код · 4 8 2 1')+btn('Подтвердить учебный код','outgoingDone()');
+ if(manageSub==='done-out')return manageReceipt('Перевод выполнен');
+ return manageBack()+mcard()+btn('На свой xWallet','jump(1)')+btn('Из xWallet '+(d?'· нужен пластик':'›'),d?"manageView('plastic')":"manageView('choose-out')",'alt')+'<p class="manage-foot">'+(d?'Для цифровой карты исходящий перевод недоступен.':'Перевод на телефон или карту другого получателя.')+'</p>';
+}
+function prepareOutgoing(){if(manageType!=='plastic')return toast('Необходим пластик');if(state.frozen)return toast('Сначала разморозьте карту');const v=Number($('#transfer-amount').value);if(!Number.isInteger(v)||v<1||v>state.balance)return toast('Проверьте доступный баланс и сумму');managePending={amount:v,kind:manageSub==='phone'?'По номеру телефона':'По номеру карты',bank:$('#transfer-bank').value};manageView('confirm-out')}
+function outgoingDone(){if(manageType!=='plastic'||manageSub!=='otp-out'||!managePending||state.frozen||managePending.amount>state.balance)return toast('Перевод недоступен');const p=managePending;manageSub='done-out';state.balance-=p.amount;entry('Перевод · '+p.kind+' · '+p.bank,-p.amount);if(state.auto&&state.balance<500){state.balance+=1000;entry('Автопополнение',1000)}update();journey()}
+function manageSettings(){
+ if(manageSub==='pin')return manageBackStep()+box('<b>Придумайте новый ПИН-код</b>Тестовый ПИН · • • • •')+btn('Установить демо-ПИН',"manageView('pin-otp')");
+ if(manageSub==='pin-otp')return manageBackStep()+box('<b>Подтвердите, что аккаунт ваш</b>Учебный СМС-код · 4 8 2 1')+btn('Подтвердить',"manageView('pin-done')");
+ if(manageSub==='pin-done')return box('<b>✓ ПИН-код изменён в демо</b>')+btn('К действиям',"manageView('')");
+ if(manageSub==='freeze')return manageBackStep()+box('<b>'+(state.frozen?'Разморозить карту?':'Заморозить карту?')+'</b>'+(state.frozen?'Оплаты снова будут доступны.':'Это защитит деньги. Разморозить карту можно в любой момент.'))+btn(state.frozen?'Разморозить':'Заморозить','toggleFreeze()');
+ if(manageSub==='terms')return manageBackStep()+box('<b>Условия MVP (по CJM)</b>До 15 000 ₽ за пополнение<br>До 15 000 ₽ из кошелька за покупку<br>До 40 000 ₽ в месяц за покупки<br>Исходящие переводы — для сценария с пластиком.<hr><small>Параметры концепции, не действующие банковские тарифы.</small>');
+ if(manageSub==='auto')return manageBackStep()+box('<b>Автопополнение · развитие</b>1 000 ₽ при остатке меньше 500 ₽. Демонстрация целевого функционала, не подтверждённый MVP.')+autoBtn();
+ return manageBack()+mcard()+'<div class="manage-settings">'+btn('Сменить ПИН-код ›',"manageView('pin')",'alt')+btn(state.frozen?'Разморозить карту ›':'Заморозить карту ›',"manageView('freeze')",'alt')+btn('Автопополнение · развитие ›',"manageView('auto')",'alt')+btn('Тарифы и условия ›',"manageView('terms')",'alt')+btn('Реквизиты ›','jump(4)','alt')+'</div>';
+}
+function toggleFreeze(){if(manageSub!=='freeze')return;state.frozen=!state.frozen;manageSub='';update();journey();toast(state.frozen?'Карта заморожена':'Карта разморожена')}
+function manageHistory(){return manageBack()+box('<small>РЕКВИЗИТЫ КАРТЫ · ДЕМО</small><b>xWallet · •• 4567</b><span>4790 12•• •••• 4567 · 08/29</span><br>CVC <span id="cv">•••</span>')+btn('Показать / скрыть CVC',"$('#cv').textContent=$('#cv').textContent==='•••'?'123':'•••'",'alt')+btn('Скопировать реквизиты','copyDemo()','alt')+'<h4 class="manage-history-title">История операций</h4><div class="manage-history">'+logHTML()+'</div>'}
+
 async function copyDemo(){try{await navigator.clipboard.writeText('4790 12•• •••• 4567 · 08/29');toast('Демореквизиты скопированы')}catch{show('Демореквизиты','4790 12•• •••• 4567 · 08/29')}}
 function restart(){quick=null;real=false;selectFlow(selectedJourney,journeyVariant)}
 function backShop(){restart();$('#menu').scrollIntoView()}
 $('#prev-step').onclick=()=>jump(step-1)
 $('#next-step').onclick=next
 $('#source').onclick=e=>{e.preventDefault();show('Клиентские пути',journeys.map((j,i)=>'<details><summary>'+j.label+'</summary>'+Object.entries(j.variants||{main:j.steps}).map(([key,l])=>'<p>'+(key==='main'?'':key==='online'?'В приложении':'На кассе')+'</p><ol>'+l.map(a=>'<li>'+a.title+'</li>').join('')+'</ol>').join('')+btn('Открыть сценарий','dialog.close();selectFlow('+i+');scrollPhone()')+'</details>').join('')+'<h3>Оригинальные экраны билайна</h3><div class="refs"><img src="'+assets.app1+'"><img src="'+assets.app2+'"></div>')}
-$('#reset').onclick=()=>{state=fresh();quick=null;real=false;category='Все';$('#search').value='';selectFlow(0);update();calculatorInputs.forEach(e=>e.value=e.defaultValue);updateCalculator();toast('Демоданные сброшены')}
+$('#reset').onclick=()=>{state=fresh();manageType='digital';manageSub='';managePending=null;quick=null;real=false;category='Все';$('#search').value='';selectFlow(0);update();calculatorInputs.forEach(e=>e.value=e.defaultValue);updateCalculator();toast('Демоданные сброшены')}
 update();journey()
 
 const calcNumber=new Intl.NumberFormat('ru-RU',{maximumFractionDigits:2});
